@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Update homepage hero section with new headline and description styling">
-      <change afterPath="$PROJECT_DIR$/components/ExploreBtn.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Add ExploreBtn component and integrate it into homepage hero section">
+      <change afterPath="$PROJECT_DIR$/components/Navbar.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -65,7 +65,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763309055540</updated>
-      <workItem from="1763309056977" duration="6276000" />
+      <workItem from="1763309056977" duration="6730000" />
     </task>
     <task id="LOCAL-00001" summary="init project">
       <option name="closed" value="true" />
@@ -139,7 +139,15 @@
       <option name="project" value="LOCAL" />
       <updated>1763323432173</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Add ExploreBtn component and integrate it into homepage hero section">
+      <option name="closed" value="true" />
+      <created>1763324267259</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1763324267259</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -178,6 +186,7 @@
     <MESSAGE value="Install LightRays" />
     <MESSAGE value="Integrate LightRays component into layout for dynamic visual effects and update LightRays with TypeScript for enhanced type safety." />
     <MESSAGE value="Update homepage hero section with new headline and description styling" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update homepage hero section with new headline and description styling" />
+    <MESSAGE value="Add ExploreBtn component and integrate it into homepage hero section" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add ExploreBtn component and integrate it into homepage hero section" />
   </component>
 </project>
