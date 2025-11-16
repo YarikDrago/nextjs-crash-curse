@@ -2,7 +2,7 @@ import React from 'react'
 
 const Page = () => {
     return (
-        <div>Welcome to NextJS</div>
+        <h1>Welcome to NextJS</h1>
     )
 }
 export default Page
