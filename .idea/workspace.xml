@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Add ExploreBtn component and integrate it into homepage hero section">
-      <change afterPath="$PROJECT_DIR$/components/Navbar.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
+    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Add Basic common header">
+      <change afterPath="$PROJECT_DIR$/components/EventCard.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -65,7 +64,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763309055540</updated>
-      <workItem from="1763309056977" duration="6730000" />
+      <workItem from="1763309056977" duration="7102000" />
     </task>
     <task id="LOCAL-00001" summary="init project">
       <option name="closed" value="true" />
@@ -147,7 +146,23 @@
       <option name="project" value="LOCAL" />
       <updated>1763324267259</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Add &quot;Featured Events&quot; section with placeholder content to homepage">
+      <option name="closed" value="true" />
+      <created>1763324704661</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1763324704661</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Add Basic common header">
+      <option name="closed" value="true" />
+      <created>1763324720273</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1763324720273</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -187,6 +202,8 @@
     <MESSAGE value="Integrate LightRays component into layout for dynamic visual effects and update LightRays with TypeScript for enhanced type safety." />
     <MESSAGE value="Update homepage hero section with new headline and description styling" />
     <MESSAGE value="Add ExploreBtn component and integrate it into homepage hero section" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add ExploreBtn component and integrate it into homepage hero section" />
+    <MESSAGE value="Add &quot;Featured Events&quot; section with placeholder content to homepage" />
+    <MESSAGE value="Add Basic common header" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add Basic common header" />
   </component>
 </project>
