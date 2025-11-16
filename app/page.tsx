@@ -1,10 +1,5 @@
 import ExploreBtn from "@/components/ExploreBtn";
 
-const events = [
-    {image: '/images/event1.png', title: 'Event 1'},
-    {image: '/images/event2.png', title: 'Event 2'},
-]
-
 const Page = () => {
     return (
         <section>
@@ -30,5 +25,6 @@ const Page = () => {
 
 import React from 'react'
 import EventCard from "@/components/EventCard";
+import {events} from "@/lib/constants";
 
 export default Page
