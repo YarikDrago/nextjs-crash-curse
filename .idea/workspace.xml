@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Install and setup MongoDB and create API POST event request.">
+    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Integrate Cloudinary for image upload in event creation and enable remote image loading in Next.js config.">
       <change beforePath="$PROJECT_DIR$/app/api/events/route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/events/route.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,7 +63,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763309055540</updated>
-      <workItem from="1763309056977" duration="17936000" />
+      <workItem from="1763309056977" duration="18984000" />
     </task>
     <task id="LOCAL-00001" summary="init project">
       <option name="closed" value="true" />
@@ -196,7 +193,15 @@
       <option name="project" value="LOCAL" />
       <updated>1763407626524</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="Integrate Cloudinary for image upload in event creation and enable remote image loading in Next.js config.">
+      <option name="closed" value="true" />
+      <created>1763408992411</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1763408992411</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -242,6 +247,8 @@
     <MESSAGE value="Use a generated data for event cards and add more info to the eventCard component." />
     <MESSAGE value="Add PostHog integration for analytics" />
     <MESSAGE value="Install and setup MongoDB and create API POST event request." />
-    <option name="LAST_COMMIT_MESSAGE" value="Install and setup MongoDB and create API POST event request." />
+    <MESSAGE value="Image upload" />
+    <MESSAGE value="Integrate Cloudinary for image upload in event creation and enable remote image loading in Next.js config." />
+    <option name="LAST_COMMIT_MESSAGE" value="Integrate Cloudinary for image upload in event creation and enable remote image loading in Next.js config." />
   </component>
 </project>
