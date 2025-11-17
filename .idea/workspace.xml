@@ -4,8 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Fetch and display events from the MongoDB.">
-      <change afterPath="$PROJECT_DIR$/app/api/events/[slug]/route.ts" afterDir="false" />
+    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Implement GET endpoint to fetch event by slug from MongoDB.">
+      <change afterPath="$PROJECT_DIR$/app/events/[slug]/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/events/[slug]/route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/events/[slug]/route.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/api/events/route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/events/route.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/EventCard.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/EventCard.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,7 +66,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763309055540</updated>
-      <workItem from="1763309056977" duration="21716000" />
+      <workItem from="1763309056977" duration="22325000" />
     </task>
     <task id="LOCAL-00001" summary="init project">
       <option name="closed" value="true" />
@@ -217,7 +220,15 @@
       <option name="project" value="LOCAL" />
       <updated>1763411134743</updated>
     </task>
-    <option name="localTasksCounter" value="20" />
+    <task id="LOCAL-00020" summary="Implement GET endpoint to fetch event by slug from MongoDB.">
+      <option name="closed" value="true" />
+      <created>1763412995058</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1763412995058</updated>
+    </task>
+    <option name="localTasksCounter" value="21" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -267,6 +278,7 @@
     <MESSAGE value="Integrate Cloudinary for image upload in event creation and enable remote image loading in Next.js config." />
     <MESSAGE value="Add GET endpoint in events API to fetch and return events sorted by creation date" />
     <MESSAGE value="Fetch and display events from the MongoDB." />
-    <option name="LAST_COMMIT_MESSAGE" value="Fetch and display events from the MongoDB." />
+    <MESSAGE value="Implement GET endpoint to fetch event by slug from MongoDB." />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement GET endpoint to fetch event by slug from MongoDB." />
   </component>
 </project>
