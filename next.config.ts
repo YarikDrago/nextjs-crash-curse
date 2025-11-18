@@ -1,6 +1,7 @@
 import type {NextConfig} from "next";
 
 const nextConfig: NextConfig = {
+    cacheComponents: true,
     // for loading images from cloudinary
     images: {
         remotePatterns: [
