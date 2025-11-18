@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Implement GET endpoint to fetch event by slug from MongoDB.">
-      <change afterPath="$PROJECT_DIR$/app/events/[slug]/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/api/events/[slug]/route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/events/[slug]/route.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/api/events/route.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/api/events/route.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/EventCard.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/EventCard.tsx" afterDir="false" />
+    <list default="true" id="548cdaad-6581-4111-ab72-d740273a258b" name="Changes" comment="Enhance EventDetailsPage with detailed layout, additional components for agenda and tags, and dynamic event information rendering.">
+      <change afterPath="$PROJECT_DIR$/components/BookEvent.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/events/[slug]/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/events/[slug]/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,7 +64,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1763309055540</updated>
-      <workItem from="1763309056977" duration="22325000" />
+      <workItem from="1763309056977" duration="27318000" />
     </task>
     <task id="LOCAL-00001" summary="init project">
       <option name="closed" value="true" />
@@ -228,7 +226,31 @@
       <option name="project" value="LOCAL" />
       <updated>1763412995058</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="Update EventCard link to use dynamic slug and add EventDetailsPage component for individual event details.">
+      <option name="closed" value="true" />
+      <created>1763413639716</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1763413639716</updated>
+    </task>
+    <task id="LOCAL-00022" summary="Fetch event details by slug in EventDetailsPage and handle missing events with notFound.">
+      <option name="closed" value="true" />
+      <created>1763413846891</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1763413846891</updated>
+    </task>
+    <task id="LOCAL-00023" summary="Enhance EventDetailsPage with detailed layout, additional components for agenda and tags, and dynamic event information rendering.">
+      <option name="closed" value="true" />
+      <created>1763485920513</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1763485920513</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -279,6 +301,9 @@
     <MESSAGE value="Add GET endpoint in events API to fetch and return events sorted by creation date" />
     <MESSAGE value="Fetch and display events from the MongoDB." />
     <MESSAGE value="Implement GET endpoint to fetch event by slug from MongoDB." />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement GET endpoint to fetch event by slug from MongoDB." />
+    <MESSAGE value="Update EventCard link to use dynamic slug and add EventDetailsPage component for individual event details." />
+    <MESSAGE value="Fetch event details by slug in EventDetailsPage and handle missing events with notFound." />
+    <MESSAGE value="Enhance EventDetailsPage with detailed layout, additional components for agenda and tags, and dynamic event information rendering." />
+    <option name="LAST_COMMIT_MESSAGE" value="Enhance EventDetailsPage with detailed layout, additional components for agenda and tags, and dynamic event information rendering." />
   </component>
 </project>
